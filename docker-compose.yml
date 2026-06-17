@@ -1,0 +1,13 @@
+services:
+  file-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: file-server
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+    volumes:
+      - ./files:/app/files
+    restart: unless-stopped

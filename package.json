@@ -1,0 +1,14 @@
+{
+  "name": "file-server",
+  "version": "1.0.0",
+  "description": "Local LAN file upload server",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4"
+  }
+}
